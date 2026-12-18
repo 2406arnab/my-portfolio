@@ -20,7 +20,7 @@ const About = () => {
     const stats = [
         {
             label: "Experience",
-            value: "3+ Years",
+            value: "4+ Years",
             icon: <Briefcase size={18} />
         },
         {

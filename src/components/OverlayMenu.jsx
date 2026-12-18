@@ -20,8 +20,8 @@ const socials = [
 ];
 
 const stats = [
-    { value: '3+', label: 'Years Exp.' },
-    { value: '3+', label: 'Projects' },
+    { value: '4+', label: 'Years Exp.' },
+    { value: '4+', label: 'Projects' },
     { value: '2', label: 'Companies' },
 ];
 
