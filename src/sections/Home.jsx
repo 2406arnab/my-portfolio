@@ -6,7 +6,7 @@ import { FaLaptopCode, FaLinkedin } from "react-icons/fa";
 import { FaFacebook, FaGithub, FaNodeJs, FaReact } from "react-icons/fa6";
 import { FiDownload } from "react-icons/fi";
 import { HiOutlineArrowRight } from "react-icons/hi";
-import { SiAngular, SiJavascript, SiMongodb, SiNextdotjs, SiSqlite, SiTailwindcss, SiTypescript } from "react-icons/si";
+import { SiAngular, SiJavascript, SiMongodb, SiNextdotjs, SiSqlite, SiTailwindcss, SiTypescript, SiStrapi, SiFlutter } from "react-icons/si";
 
 import avatar from "../assets/avatar.png";
 
@@ -48,6 +48,16 @@ const rolesData = [
         Icon: FaNodeJs,
         color: "#68a063",
     },
+    {
+        role: "Flutter Developer",
+        Icon: SiFlutter,
+        color: "#3178c6",
+    },
+    {
+        role: "Strapi Developer",
+        Icon: SiStrapi,
+        color: "#8c4bff",
+    },
 ];
 
 /* ─────────────────────────────────────────
@@ -59,6 +69,8 @@ const techStack = [
     { label: "Node.js", Icon: FaNodeJs, color: "#68a063" },
     { label: "Next.js", Icon: SiNextdotjs, color: "#61dafb" },
     { label: "Angular", Icon: SiAngular, color: "#fcda3fff" },
+    { label: "Flutter", Icon: SiFlutter, color: "#54c5f8" },
+    { label: "Strapi", Icon: SiStrapi, color: "#8c4bff" },
     { label: "MongoDB", Icon: SiMongodb, color: "#00ed64" },
     { label: "PostgreSQL", Icon: SiSqlite, color: "#00ed64" },
     { label: "TypeScript", Icon: SiTypescript, color: "#3178c6" },

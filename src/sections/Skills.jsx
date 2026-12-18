@@ -7,7 +7,9 @@ import { GrTechnology } from "react-icons/gr";
 import {
     SiAngular,
     SiMongodb,
-    SiTailwindcss, SiTypescript, SiNextdotjs
+    SiTailwindcss, SiTypescript, SiNextdotjs,
+    SiFlutter,
+    SiStrapi
 } from 'react-icons/si';
 
 export default function Skills() {
@@ -20,6 +22,7 @@ export default function Skills() {
                 { icon: <SiTypescript />, name: "TypeScript" },
                 { icon: <SiTailwindcss />, name: "Tailwind CSS" },
                 { icon: <SiAngular />, name: "Angular" },
+                { icon: <SiFlutter />, name: "Flutter" },
             ],
         },
         {
@@ -27,6 +30,7 @@ export default function Skills() {
             skills: [
                 { icon: <SiNextdotjs />, name: "Next.js" },
                 { icon: <DiNodejsSmall />, name: "Node.js" },
+                { icon: <SiStrapi />, name: "Strapi" },
             ],
         },
         {

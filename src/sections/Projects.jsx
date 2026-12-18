@@ -1,12 +1,16 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react'
+import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion';
+import { ArrowUpRight } from "lucide-react";
+import { useEffect, useRef, useState } from 'react';
 import project1 from "../assets/project1.png";
-import Project_1 from "../assets/Project_1.png";
 import project2 from "../assets/project2.png";
+import project3 from "../assets/project3.png";
+import project4 from "../assets/project4.png";
+import project5 from "../assets/project5.png";
+import Project_1 from "../assets/Project_1.png";
 import Project_2 from "../assets/Project_2.png";
 import Project_3 from "../assets/Project_3.png";
-import project3 from "../assets/project3.png";
-import { AnimatePresence, useMotionValueEvent, useScroll, motion, useTransform, useSpring } from 'framer-motion';
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import Project_4 from "../assets/Project_4.png";
+import Project_5 from "../assets/Project_5.png";
 
 const useIsMobile = (query = "(max-width: 767px)") => {
     const [isMobile, setIsMobile] = useState(
@@ -48,10 +52,26 @@ const projects = [
         tag: "B2B Platform",
         index: "03",
     },
+    {
+        title: "Proquantic",
+        subtitle: "Business Web Platform",
+        link: "https://proquantic-ui.proquantic.work/",
+        accent: "#facc15",
+        tag: "Business Platform",
+        index: "04",
+    },
+    {
+        title: "Calify",
+        subtitle: "Meal Subscription Platform",
+        link: "https://calify.com.qa/",
+        accent: "#fb923c",
+        tag: "E-Commerce",
+        index: "05",
+    },
 ];
 
-const mobileImages = [project1, project2, project3];
-const desktopImages = [Project_1, Project_2, Project_3];
+const mobileImages = [project1, project2, project3, project4, project5];
+const desktopImages = [Project_1, Project_2, Project_3, Project_4, Project_5];
 
 /* ── Desktop: full scroll-snap experience ── */
 function DesktopProjects() {
